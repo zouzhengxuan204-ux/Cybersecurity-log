@@ -1,0 +1,15 @@
+# Java compiler output
+.build/
+bin/
+out/
+*.class
+
+# Temporary files created while saving
+*.tmp
+
+# Local IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
