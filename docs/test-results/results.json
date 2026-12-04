@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T01_sample_workflow",
+    "result": "PASS",
+    "verified": "Sample load, display, found/missing search, statistics, repeated systems, save and report"
+  },
+  {
+    "id": "T02_console_add",
+    "result": "PASS",
+    "verified": "Three console records cover LOW, MEDIUM, HIGH and case-insensitive system grouping"
+  },
+  {
+    "id": "T03_restart_roundtrip",
+    "result": "PASS",
+    "verified": "New process restores saved records; second load skips duplicates; saved bytes unchanged"
+  },
+  {
+    "id": "T04_all_risk_pairs",
+    "result": "PASS",
+    "verified": "All nine impact/urgency pairs and every score boundary agree with the specified risk table"
+  },
+  {
+    "id": "T05_invalid_console",
+    "result": "PASS",
+    "verified": "Invalid menu/ID/text/date/number/duplicate inputs retry; leap date accepted; only valid rows stored"
+  },
+  {
+    "id": "T06_malformed_file",
+    "result": "PASS",
+    "verified": "12 invalid/duplicate rows skipped, blank ignored, inconsistent recognised risk recalculated and saved"
+  },
+  {
+    "id": "T07_empty_and_missing",
+    "result": "PASS",
+    "verified": "Missing file handled; empty display/search/statistics/repeated systems/report remain usable"
+  },
+  {
+    "id": "T08_capacity",
+    "result": "PASS",
+    "verified": "101 file records cap at 100; an additional console add is refused without array overflow"
+  },
+  {
+    "id": "T09_write_failure",
+    "result": "PASS",
+    "verified": "Blocked data/report paths report errors; failed save-on-exit returns to menu; existing content preserved"
+  },
+  {
+    "id": "T10_partial_input",
+    "result": "PASS",
+    "verified": "EOF during add exits cleanly and does not store an incomplete record"
+  },
+  {
+    "id": "T11_utf8_bom",
+    "result": "PASS",
+    "verified": "UTF-8 Chinese fields and optional first-line BOM load and save correctly"
+  },
+  {
+    "id": "T12_empty_file",
+    "result": "PASS",
+    "verified": "Empty input file and empty save are valid and do not divide by zero"
+  },
+  {
+    "id": "T13_merge_existing",
+    "result": "PASS",
+    "verified": "Merge retains an existing unsaved incident and appends only the new ID"
+  },
+  {
+    "id": "T14_save_on_exit",
+    "result": "PASS",
+    "verified": "All-HIGH percentage is 100.00%; save-on-exit persists the session"
+  },
+  {
+    "id": "T15_invalid_utf8",
+    "result": "PASS",
+    "verified": "Malformed UTF-8 raises a handled read error and preserves the existing session"
+  },
+  {
+    "id": "T16_missing_preserves_session",
+    "result": "PASS",
+    "verified": "Loading a missing file preserves an unsaved session record"
+  }
+]

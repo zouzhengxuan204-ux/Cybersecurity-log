@@ -1,0 +1,78 @@
+INPUT (one entry per line)
+7
+4
+6
+0
+
+ACTUAL STDOUT
+Cybersecurity Incident Log and Risk Classification System
+CSS3100 | Problem 27
+Educational simulation. Risk rules are provisional.
+Starting empty. Choose 7 to load saved examples or records.
+Data folder: <workspace>\work\test-runs\T06_malformed_file
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Line 1: risk recalculated as HIGH.
+Skipped line 2: duplicate incident ID inc001
+Skipped line 3: expected 7 pipe-separated fields
+Skipped line 4: invalid ID, system, type or date
+Skipped line 5: invalid ID, system, type or date
+Skipped line 6: For input string: "x"
+Skipped line 7: impact and urgency must be 1-3
+Skipped line 8: impact and urgency must be 1-3
+Skipped line 9: unknown risk category
+Skipped line 10: unknown risk category
+Skipped line 11: invalid ID, system, type or date
+Skipped line 12: For input string: "999999999999999"
+Skipped line 13: invalid ID, system, type or date
+Load result: 2 loaded, 12 skipped, 1 risk label(s) corrected.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: RISK STATISTICS
+Total incidents: 2
+LOW: 0
+MEDIUM: 1
+HIGH: 1
+HIGH-risk percentage: 50.00%
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Saved 2 incident(s) to incidents.txt.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Goodbye.
+
+ACTUAL STDERR
+
+EXIT CODE: 0

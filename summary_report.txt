@@ -1,0 +1,43 @@
+CYBERSECURITY INCIDENT SUMMARY REPORT
+CSS3100 | Problem 27
+Educational simulation; risk rules are provisional project assumptions.
+Risk score = impact + urgency (each 1-3). LOW <= 3; MEDIUM <= 4; otherwise HIGH.
+
+RISK STATISTICS
+Total incidents: 3
+LOW: 1
+MEDIUM: 1
+HIGH: 1
+HIGH-risk percentage: 33.33%
+
+SYSTEMS WITH REPEATED INCIDENTS
+Web Server: 2 incidents
+
+INCIDENT DETAILS
+Incident ID: INC001
+Affected System: Web Server
+Incident Type: Brute Force Attack
+Date: 2026-11-26
+Impact: 3
+Urgency: 2
+Risk Score: 5
+Risk Category: HIGH
+
+Incident ID: INC002
+Affected System: Email Server
+Incident Type: Suspicious Email
+Date: 2026-11-25
+Impact: 1
+Urgency: 1
+Risk Score: 2
+Risk Category: LOW
+
+Incident ID: INC003
+Affected System: Web Server
+Incident Type: Unauthorized Login Attempt
+Date: 2026-11-26
+Impact: 2
+Urgency: 2
+Risk Score: 4
+Risk Category: MEDIUM
+

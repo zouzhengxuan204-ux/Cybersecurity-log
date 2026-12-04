@@ -1,0 +1,123 @@
+INPUT (one entry per line)
+1
+F1
+Server
+Test
+2026-11-26
+3
+3
+6
+8
+0
+1
+4
+0
+0
+
+ACTUAL STDOUT
+Cybersecurity Incident Log and Risk Classification System
+CSS3100 | Problem 27
+Educational simulation. Risk rules are provisional.
+Starting empty. Choose 7 to load saved examples or records.
+Data folder: <workspace>\work\test-runs\T09_write_failure
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Incident ID: Affected system: Incident type: Incident date (yyyy-MM-dd): Impact level (1-3): Urgency level (1-3): Added F1. Risk score: 6; Risk category: HIGH
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Could not write incidents.txt: incidents.txt
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: CYBERSECURITY INCIDENT SUMMARY REPORT
+CSS3100 | Problem 27
+Educational simulation; risk rules are provisional project assumptions.
+Risk score = impact + urgency (each 1-3). LOW <= 3; MEDIUM <= 4; otherwise HIGH.
+
+RISK STATISTICS
+Total incidents: 1
+LOW: 0
+MEDIUM: 0
+HIGH: 1
+HIGH-risk percentage: 100.00%
+
+SYSTEMS WITH REPEATED INCIDENTS
+No systems with repeated incidents.
+
+INCIDENT DETAILS
+Incident ID: F1
+Affected System: Server
+Incident Type: Test
+Date: 2026-11-26
+Impact: 3
+Urgency: 3
+Risk Score: 6
+Risk Category: HIGH
+
+Could not write summary_report.txt: summary_report.txt
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Save session before exit? (1=yes, 0=no): Could not write incidents.txt: incidents.txt
+Save failed. Returning to the menu.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: RISK STATISTICS
+Total incidents: 1
+LOW: 0
+MEDIUM: 0
+HIGH: 1
+HIGH-risk percentage: 100.00%
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Save session before exit? (1=yes, 0=no): Goodbye.
+
+ACTUAL STDERR
+
+EXIT CODE: 0

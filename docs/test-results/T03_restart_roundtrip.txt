@@ -1,0 +1,118 @@
+INPUT (one entry per line)
+7
+7
+2
+4
+6
+0
+
+ACTUAL STDOUT
+Cybersecurity Incident Log and Risk Classification System
+CSS3100 | Problem 27
+Educational simulation. Risk rules are provisional.
+Starting empty. Choose 7 to load saved examples or records.
+Data folder: <workspace>\work\test-runs\T02_console_add
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Load result: 3 loaded, 0 skipped, 0 risk label(s) corrected.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Skipped line 1: duplicate incident ID INC001
+Skipped line 2: duplicate incident ID INC002
+Skipped line 3: duplicate incident ID INC003
+Load result: 0 loaded, 3 skipped, 0 risk label(s) corrected.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Incident ID: INC001
+Affected System: Web Server
+Incident Type: Brute Force Attack
+Date: 2026-11-26
+Impact: 3
+Urgency: 2
+Risk Score: 5
+Risk Category: HIGH
+
+Incident ID: INC002
+Affected System: Email Server
+Incident Type: Suspicious Email
+Date: 2026-11-25
+Impact: 1
+Urgency: 1
+Risk Score: 2
+Risk Category: LOW
+
+Incident ID: INC003
+Affected System: web server
+Incident Type: Unauthorized Login Attempt
+Date: 2026-11-26
+Impact: 2
+Urgency: 2
+Risk Score: 4
+Risk Category: MEDIUM
+
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: RISK STATISTICS
+Total incidents: 3
+LOW: 1
+MEDIUM: 1
+HIGH: 1
+HIGH-risk percentage: 33.33%
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Saved 3 incident(s) to incidents.txt.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Goodbye.
+
+ACTUAL STDERR
+
+EXIT CODE: 0

@@ -1,0 +1,67 @@
+INPUT (one entry per line)
+7
+1
+4
+0
+0
+
+ACTUAL STDOUT
+Cybersecurity Incident Log and Risk Classification System
+CSS3100 | Problem 27
+Educational simulation. Risk rules are provisional.
+Starting empty. Choose 7 to load saved examples or records.
+Data folder: <workspace>\work\test-runs\T08_capacity
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Skipped line 101: storage full
+Load result: 100 loaded, 1 skipped, 0 risk label(s) corrected.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Storage full. Maximum 100 incidents.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: RISK STATISTICS
+Total incidents: 100
+LOW: 100
+MEDIUM: 0
+HIGH: 0
+HIGH-risk percentage: 0.00%
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Save session before exit? (1=yes, 0=no): Goodbye.
+
+ACTUAL STDERR
+
+EXIT CODE: 0

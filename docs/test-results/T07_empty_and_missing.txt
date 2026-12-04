@@ -1,0 +1,122 @@
+INPUT (one entry per line)
+2
+3
+NONE
+4
+5
+7
+8
+0
+
+ACTUAL STDOUT
+Cybersecurity Incident Log and Risk Classification System
+CSS3100 | Problem 27
+Educational simulation. Risk rules are provisional.
+Starting empty. Choose 7 to load saved examples or records.
+Data folder: <workspace>\work\test-runs\T07_empty_and_missing
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: No incidents recorded.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Search incident ID: Incident not found: NONE
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: RISK STATISTICS
+Total incidents: 0
+LOW: 0
+MEDIUM: 0
+HIGH: 0
+HIGH-risk percentage: 0.00%
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: SYSTEMS WITH REPEATED INCIDENTS
+No systems with repeated incidents.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Could not read incidents.txt: incidents.txt
+Existing records and any rows already loaded are retained.
+Load result: 0 loaded, 0 skipped, 0 risk label(s) corrected.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: CYBERSECURITY INCIDENT SUMMARY REPORT
+CSS3100 | Problem 27
+Educational simulation; risk rules are provisional project assumptions.
+Risk score = impact + urgency (each 1-3). LOW <= 3; MEDIUM <= 4; otherwise HIGH.
+
+RISK STATISTICS
+Total incidents: 0
+LOW: 0
+MEDIUM: 0
+HIGH: 0
+HIGH-risk percentage: 0.00%
+
+SYSTEMS WITH REPEATED INCIDENTS
+No systems with repeated incidents.
+
+INCIDENT DETAILS
+No incidents recorded.
+Summary report written to summary_report.txt.
+
+1. Add New Incident
+2. Display All Incidents
+3. Search Incident by ID
+4. Display Risk Statistics
+5. Identify Systems with Repeated Incidents
+6. Save Incidents to File
+7. Load Incidents from File
+8. Generate Summary Report
+0. Exit
+Choose an option: Goodbye.
+
+ACTUAL STDERR
+
+EXIT CODE: 0
